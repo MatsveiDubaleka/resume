@@ -1,4 +1,4 @@
-import { PdfResumePage } from "./pdf-resume-page";
+import { PdfResumePage } from "@/components/pdf/pdf-resume-page";
 
 export const instant = false;
 
