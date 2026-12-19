@@ -80,7 +80,7 @@ export function Resume() {
                 </ContactRow>
               </ul>
             </address>
-            <Link href="/pdf-resume" prefetch>
+            <Link href="/en/pdf-resume" prefetch>
               <Button className="mt-4" variant={"outline"}>
                 PDF CV Resume
               </Button>
