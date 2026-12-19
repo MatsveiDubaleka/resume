@@ -5,16 +5,19 @@ import {
   Geist,
   Geist_Mono,
   Instrument_Serif,
-  Playfair_Display, Inter } from "next/font/google";
+  Playfair_Display,
+  Inter,
+} from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
+import Head from "next/head";
 
 const playfairDisplayHeading = Playfair_Display({
   subsets: ["latin"],
   variable: "--font-heading",
 });
 
-const inter = Inter({subsets:['latin'],variable:'--font-sans'});
+const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -114,6 +117,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         playfairDisplayHeading.variable,
       )}
     >
+      <Head>
+        <link rel="icon" href="/favicon.ico" sizes="any" />
+      </Head>
       <body className="flex min-h-full flex-col bg-background font-sans text-foreground">
         {children}
         <Analytics />
